@@ -54,3 +54,21 @@ npm test
 npm run build
 npm run test:e2e
 ```
+### our team details
+👥 Our Team
+
+This project was collaboratively developed by four team members during the hackathon.
+
+Team Members
+
+Team Member| GitHub Profile| Contribution
+Member 1| "chetannayak584" ([https://github.com/chetannayak584-commits](https://github.com/chetannayak584-commits))|Backend and application logic
+Member 2| "AdityaBilgi" ([https://github.com/username2](https://github.com/AdityaBilgi))| Frontend and UI/UX
+Member 3| "abhikshakulal" ([https://github.com/username3](https://github.com/abhikshakulal))| Dataset management
+Member 4| "ambikashetty2302" ([https://github.com/username4](https://github.com/ambikashetty2302-ship-it))| Testing, debugging and integration
+
+🤝 Development Approach
+
+All four team members collaborated using a shared laptop and development environment. We worked together on planning, implementation, debugging, testing and integrating the project.
+
+AI-assisted tools were used to support our development workflow.
