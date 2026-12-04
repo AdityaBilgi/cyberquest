@@ -31,3 +31,6 @@ skills-lock.json
 # OS / editor artifacts
 .DS_Store
 Thumbs.db
+
+.vercel
+.env*
