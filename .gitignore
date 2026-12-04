@@ -1,0 +1,33 @@
+# Dependencies & local caches
+node_modules/
+*- Copy/
+*- Copy.*
+.npm/
+
+# Build & TypeScript incremental artifacts
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Local SQLite database & WAL journals
+data/
+backend/data/*.db
+backend/data/*.db-shm
+backend/data/*.db-wal
+
+# Environment secrets (keep .env.example)
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Deployment & local agent metadata
+.vercel/
+.agents/
+skills-lock.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

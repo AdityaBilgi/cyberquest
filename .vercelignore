@@ -1,0 +1,17 @@
+node_modules/
+node_modules - Copy/
+data - Copy/
+dist - Copy/
+.agents/
+.agents - Copy/
+skills-lock.json
+skills-lock - Copy.json
+backend/data/
+frontend/dist/
+tests/
+.env
+.env.*
+backend/.env
+backend/.env.*
+*.tsbuildinfo
+.git/
